@@ -42,6 +42,24 @@ Type the folloing:
 To upgrade to the latest version of the library run the following in the console:
 ```sudo pip3 install ohbotWin --upgrade```
 
+Quick install from this repository
+--------
+
+If you have cloned or downloaded this repository, you can install the library
+and all of its dependencies in one step using the included installation script
+instead of running the `pip` commands manually.
+
+* **Command Prompt:** double-click `install.bat`, or run it from a console:
+
+  ```install.bat```
+
+* **PowerShell:**
+
+  ```powershell -ExecutionPolicy Bypass -File .\install.ps1```
+
+The script locates your Python 3 interpreter, makes sure `pip` is available,
+and then installs `ohbotWin` together with `pyserial`, `comtypes` and `lxml`.
+
 Installing more voices (optional)
 --------
 
